@@ -1,1 +1,0 @@
-![](http://blake.bcm.edu/emanwiki/EMAN2?action=AttachFile&do=get&target=idea_5_c.png)
