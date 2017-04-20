@@ -28,3 +28,4 @@ When prompted to set a user name, enter `root`. This should give you an account 
     export KMP_AFFINITY=disabled # per https://github.com/Microsoft/BashOnWindows/issues/785#issuecomment-238079769
     ```
 4. Download and install `eman2.2.linux64.centos7.sh`.
+5. Start X Server before running eman2.
