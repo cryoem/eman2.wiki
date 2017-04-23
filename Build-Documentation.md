@@ -20,6 +20,10 @@ Packages that are available on https://anaconda.org can be installed into any co
 Most of EMAN2 dependencies can be found on anaconda's channels, `defaults` and `conda-forge`. A few that do not exist or need to be customized have been built and uploaded to channel [cryoem](https://anaconda.org/cryoem/dashboard). The recipes are hosted in seperate repositories on GitHub. Every recipe repository follows the feedstock approach of [conda-forge](http://conda-forge.github.io/). See [here](https://github.com/cryoem?utf8=%E2%9C%93&q=-feedstock&type=&language=) for a complete list.
 
 ## Build Strategies
+**:TODO:** Advantages/disadvantages/comparison of the strategies.
+
+**:TODO:** Resulting file hierarchies, EMAN2DIR
+
 It is possible to utilize conda for building and installing EMAN2 in a few ways. One way is to just install binaries with conda and point to the right locations of dependencies during cmake configuration. Another way is to make use of the newly added features in EMAN2's cmake which find the dependencies automatically. These features are activated only when the build is performed by `conda-build`. Cmake knows the build is a `conda-build` build only through an environment variable. So, it is possible to set the specific environment variable manually and still activate those features without actually using `conda-build`. Third way is to use a recipe to run `conda-build`. Basic instructions for all three strategies follow. 
 
 ### 1. Use conda for binaries only
