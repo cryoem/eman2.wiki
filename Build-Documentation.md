@@ -66,4 +66,9 @@ Docker images and helper scripts are at https://github.com/cryoem/docker-images.
 :TODO: More explanation.
 
 ### Pydusa, OpenMPI and Fftw-mpi
-The version of `OpenMPI` provided with EMAN2 installer may not work with user's batch queueing system, meaning they would not be able to run jobs on more than one node at a time. In that case, installer-provided `OpenMPI` needs to be removed, `pydusa` and `fftw-mpi` need to be installed against `OpenMPI` that is present in the system. Two scripts, one that uninstalls installer provided `OpenMPI`, `pydusa` and `fftw-mpi`, and another that builds `fftw-mpi` and `pydusa` against the system `OpenMPI` are provided. The installer prints a detailed message regarding this issue.
+The version of `OpenMPI` provided with EMAN2 installer may not work with user's batch queueing system, meaning they would not be able to run jobs on more than one node at a time. In that case, installer-provided `OpenMPI` needs to be removed, `pydusa` and `fftw-mpi` need to be installed against `OpenMPI` that is present in the system. Two scripts, one that uninstalls installer provided `OpenMPI`~~, `pydusa` and `fftw-mpi`,~~ and another that builds `fftw-mpi` and `pydusa` against the system `OpenMPI` are provided. The installer prints a detailed message regarding this issue.
+
+Only OpenMPI is force-removed.
+1. So the system or newly installed version is used
+1. Force-removing fftw-mpi and, specifically, pydusa leaves the system broken.
+1. Even if not removed, later installations overwrite, so there isn't any need to uninstall anyways.
