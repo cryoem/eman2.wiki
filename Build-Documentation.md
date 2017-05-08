@@ -65,6 +65,9 @@ https://github.com/cryoem/buils-scripts
 #### Cron
 :TODO:
 
+#### Windows
+[[Windows]]
+
 
 #### Docker
 Docker images and helper scripts are at https://github.com/cryoem/docker-images.
