@@ -17,3 +17,5 @@
       ftype Python.File
    ```
    Should be solved with Python Launcher
+
+5.  Reorganizing file structure via cmake doesn't seem necessary. ???
