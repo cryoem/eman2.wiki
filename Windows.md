@@ -11,3 +11,9 @@
 - win7 sdks
 - vc9 patch
 - Python Launcher
+
+4. ```
+      assoc .py
+      ftype Python.File
+   ```
+   Should be solved with Python Launcher
