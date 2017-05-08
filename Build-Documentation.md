@@ -60,7 +60,13 @@ The installer includes additional tools such as `conda`, `conda-build`, `pip`. T
 ### Build Machines
 The binary packages are built on three physical machines. The operating systems are `Mac OSX 10.10`, `CentOS 7` and `Windows 10`. `CentOS 6` binaries are built in a `CentOS 6` docker container on the `CentOS 7` machine.
 
-### Docker
+https://github.com/cryoem/buils-scripts
+
+#### Cron
+:TODO:
+
+
+#### Docker
 Docker images and helper scripts are at https://github.com/cryoem/docker-images.
 
 :TODO: More explanation.
