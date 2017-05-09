@@ -72,6 +72,8 @@ https://github.com/cryoem/buils-scripts
 #### Docker
 Docker images and helper scripts are at https://github.com/cryoem/docker-images.
 
+Runs as root on Linux.
+
 :TODO: More explanation.
 
 ### Pydusa, OpenMPI and Fftw-mpi
