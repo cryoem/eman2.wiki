@@ -73,6 +73,7 @@ https://github.com/cryoem/buils-scripts
 Docker images and helper scripts are at https://github.com/cryoem/docker-images.
 
 Runs as root on Linux.
+`chown` doesn't work, the resulting installer has root ownership.
 
 :TODO: More explanation.
 
