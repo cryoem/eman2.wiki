@@ -19,3 +19,5 @@
    Should be solved with Python Launcher
 
 5.  Reorganizing file structure via cmake doesn't seem necessary. ???
+
+6. `mklink` can be run by admin only
