@@ -88,7 +88,7 @@ Only OpenMPI is force-removed.
 
 ### NumPy versions speed comparison
 
-NumPy |         |speed         |       |size: |	            |                                                |
+NumPy |         |speed         |       |size: |	             |    CentOS 7 build machine                      |
 ------|---------|--------------|-------|------|--------------|------------------------------------------------|
   1.7 | speed: | 0.7204385278 |	size: | 192	 | OS: Linux	| CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz |
   1.8 | speed: | 0.7249802994 |	size: | 192	 | OS: Linux	| CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz |
