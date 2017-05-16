@@ -88,9 +88,12 @@ Only OpenMPI is force-removed.
 
 ### NumPy versions speed comparison
 
-NumPy  1.7 speed: 0.7204385278	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
-NumPy  1.8 speed: 0.724980299448	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
-NumPy  1.9 speed: 1.21935056329	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
-NumPy 1.10 speed: 1.20576671035	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
-NumPy 1.11 speed: 1.22748498999	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
-NumPy 1.12 speed: 1.21854304636	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
+NumPy |         |speed         |       |size: |	            |                                                |
+------|---------|--------------|-------|------|--------------|------------------------------------------------|
+  1.7 | speed: | 0.7204385278 |	size: | 192	 | OS: Linux	| CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz |
+  1.8 | speed: | 0.7249802994 |	size: | 192	 | OS: Linux	| CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz |
+  1.9 | speed: | 1.2193505632 |	size: | 192	 | OS: Linux	| CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz |
+ 1.10 | speed: | 1.2057667103 |	size: | 192	 | OS: Linux	| CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz |
+ 1.11 | speed: | 1.2274849899 |	size: | 192	 | OS: Linux	| CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz |
+ 1.12 | speed: | 1.2185430463 |	size: | 192	 | OS: Linux	| CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz |
+
