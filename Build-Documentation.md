@@ -84,3 +84,13 @@ Only OpenMPI is force-removed.
 1. So the system or newly installed version is used
 1. Force-removing fftw-mpi and, specifically, pydusa leaves the system broken.
 1. Even if not removed, later installations overwrite, so there isn't any need to uninstall anyways.
+
+
+### NumPy versions speed comparison
+
+NumPy  1.7 speed: 0.7204385278	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
+NumPy  1.8 speed: 0.724980299448	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
+NumPy  1.9 speed: 1.21935056329	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
+NumPy 1.10 speed: 1.20576671035	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
+NumPy 1.11 speed: 1.22748498999	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
+NumPy 1.12 speed: 1.21854304636	size: 192	OS: Linux	CPU: Intel(R) Core(TM) i7-6770HQ CPU @ 2.60GHz
