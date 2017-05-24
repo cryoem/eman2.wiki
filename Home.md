@@ -1,3 +1,3 @@
-Welcome to the eman2 wiki!
+The GitHub wiki is not used. Please see the standalone EMAN2 wiki instead:
 
-# Under Construction
+http://eman2.org
